@@ -1,0 +1,46 @@
+```json
+{
+    "top3": [
+        {
+            "file": "idea_01.md",
+            "concept": "Agri-Lien Pro",
+            "score_10": 8.5,
+            "mvp_90j": [
+                "Interface web acheteur pour commande de lots standardisés",
+                "Application agent terrain pour validation qualité et scan QR code",
+                "Tableau de bord traçabilité en temps réel"
+            ],
+            "pricing": "Commission de 10% sur transaction + forfait logistique transparent (ex: 500 FCFA/cagette).",
+            "acquisition_channel": "Ciblage direct des centrales d'achat de supermarchés et recrutement d'agents terrain pour engager les coopératives.",
+            "why": "Résout un problème économique majeur (pertes post-récolte) avec une solution B2B claire, une monétisation immédiate et un MVP focalisé sur la traçabilité et la qualité, clés pour la confiance."
+        },
+        {
+            "file": "idea_02.md",
+            "concept": "Télé-Consult Santé+",
+            "score_10": 7.5,
+            "mvp_90j": [
+                "Service d'appel avec rappel garanti sous 45 min",
+                "Carnet de santé numérique basique (stockage sécurisé des prescriptions)",
+                "Envoi d'ordonnance électronique valable en pharmacie partenaire"
+            ],
+            "pricing": "Consultation à l'acte à 2 000 FCFA (~3.3 USD) via Mobile Money + forfait mensuel \"Suivi+\" à 3 500 FCFA.",
+            "acquisition_channel": "Partenariats avec mutuelles de santé et pharmacies de quartier pour le référencement et la démonstration.",
+            "why": "Adresse un besoin criant d'accessibilité aux soins avec un MVP simple (appel vocal) adapté au contexte, un modèle de revenus clair et un canal d'acquisition crédible via les pharmacies."
+        },
+        {
+            "file": "idea_04.md",
+            "concept": "Agri-Lien Pro",
+            "score_10": 7.0,
+            "mvp_90j": [
+                "Module de pré-contrat digital pour ventes forward",
+                "Tableau de bord logistique avec suivi en temps réel",
+                "Accès à l'avance sur commande (50%) via partenaire microfinance"
+            ],
+            "pricing": "Commission de 7% sur transaction + frais de service financier (1.5% de l'avance) + forfait logistique.",
+            "acquisition_channel": "Ciblage direct des agro-industriels (minoteries, huileries) et collaboration avec des ONG agricoles pour recruter les coopératives.",
+            "why": "Va au-delà de la mise en relation en adressant le frein financier majeur (trésorerie) via l'avance sur contrat, créant un verrouillage fort et une valeur client très élevée pour les deux côtés du marché."
+        }
+    ],
+    "recommendation": "Priorisez Agri-Lien (idée 01). Son MVP est le plus abouti et exécutable en 90 jours, avec un focus opérationnel précis (traçabilité, qualité). La logistique mutualisée est un avantage différenciant tangible. Lancez avec un corridor restreint (ex: Bouaké-Abidjan) pour prouver le modèle avant de scaler. L'idée 04 (financement) est un excellent levier de croissance future une fois la confiance établie."
+}
+```
